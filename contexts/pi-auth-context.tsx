@@ -157,7 +157,7 @@ UserPurchaseBalance[] | null
 const [user, setUser] = useState<PiUser | null>(null);
 
 const continueAsGuest = () => {
-setIsGuest(true);
+setIsGuest(true); setIsAuthenticated(true);
 setHasError(false);
 setAuthMessage("Continuing in preview mode");
 };
